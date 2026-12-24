@@ -40,3 +40,10 @@ footer nav{display:flex;flex-wrap:wrap;gap:0 22px;margin-bottom:14px;font-size:1
 footer nav a{display:inline-flex;align-items:center;min-height:48px;color:var(--ink);font-weight:600}
 footer p{margin:0 0 6px}
 @media (min-width:720px){:root{--pad:40px}h1{font-size:44px}h2{font-size:28px}}
+.free{display:flex;flex-wrap:wrap;gap:8px;margin:20px 0 0;padding:0;list-style:none}
+.free li{margin:0;padding:7px 14px;border-radius:999px;background:#E8F0FE;color:var(--blue-d);font-size:16px;line-height:1.5;font-weight:600}
+.get-app h2{margin-top:0}
+.related{padding:0;list-style:none}
+.related li{margin:0}
+.related a{display:flex;align-items:center;min-height:52px;padding:12px 0;border-bottom:1px solid var(--line);color:var(--ink);font-weight:600;text-decoration:none}
+.related a:hover{color:var(--blue-d)}
