@@ -47,3 +47,6 @@ footer p{margin:0 0 6px}
 .related li{margin:0}
 .related a{display:flex;align-items:center;min-height:52px;padding:12px 0;border-bottom:1px solid var(--line);color:var(--ink);font-weight:600;text-decoration:none}
 .related a:hover{color:var(--blue-d)}
+figure.wide{max-width:none;margin-bottom:28px}
+figure.wide img{width:100%;border:1px solid var(--line-2);border-radius:14px}
+.all{margin-top:20px}
