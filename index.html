@@ -199,6 +199,8 @@ section{padding:72px 0}
 .more{display:inline-flex;align-items:center;min-height:48px;font-weight:600;text-decoration:none}
 .more::after{content:" \2192"}
 
+.checks .spec:first-child{padding-top:0}
+
 /* open source */
 .engines{width:100%;border-collapse:collapse;margin:30px 0 14px;font-size:16px;line-height:1.45}
 .engines caption{text-align:left;font-size:17px;font-weight:700;color:var(--ink);padding-bottom:12px}
@@ -406,11 +408,26 @@ footer .tm p{margin:0 0 6px}
   </div>
 </section>
 
+<section class="story" id="choose" aria-labelledby="choose-title">
+  <div class="wrap grid">
+    <div>
+      <p class="label"><b>04</b> 고르는 기준</p>
+      <h2 class="h2" id="choose-title"><span class="ph">앱을 고르실 때</span> <span class="ph">확인해 보세요</span></h2>
+    </div>
+    <div class="checks">
+      <div class="spec"><h3>어떤 권한을 쓰는지</h3><p>앱이 어떤 권한을 쓰는지는 Play 스토어의 ‘앱 정보’에서 볼 수 있습니다. 순수오피스의 목록에는 인터넷도, 위치도, 연락처도, 카메라도, 마이크도 없습니다. 문서를 여는 데 필요하지 않기 때문입니다.</p></div>
+      <div class="spec"><h3>보기만 하는지, 고칠 수도 있는지</h3><p>워드 보고서, 엑셀 표, 발표 자료, 한글 서식, PDF를 앱 하나로 고칩니다. 형식마다 다른 앱을 받지 않으셔도 됩니다.</p></div>
+      <div class="spec"><h3>원본이 그대로 남는지</h3><p>고친 문서는 기본으로 사본에 저장합니다. 원본은 직접 고르실 때만 바뀝니다.</p></div>
+      <div class="spec"><h3>오래된 파일도 열리는지</h3><p>DOC, XLS, PPT처럼 오래된 파일도 엽니다.</p></div>
+    </div>
+  </div>
+</section>
+
 <section class="oss" id="open-source" aria-labelledby="oss-title">
   <div class="wrap grid">
     <div>
-      <p class="label"><b>04</b> 오픈소스</p>
-      <h2 class="h2" id="oss-title"><span class="ph">좋은 오픈소스 위에서</span> <span class="ph">만들고, 고친 것은</span> <span class="ph">돌려보냅니다</span></h2>
+      <p class="label"><b>05</b> 오픈소스</p>
+      <h2 class="h2" id="oss-title"><span class="ph">좋은 오픈소스 위에서</span> <span class="ph">만들고, 고친 것을</span> <span class="ph">조금씩 돌려보냅니다</span></h2>
     </div>
     <div>
       <p style="margin-top:22px">순수오피스는 여러 사람이 공개한 오픈소스 엔진을 가져와, 실제 문서에 맞게 고쳐서 만들었습니다. 어떤 엔진을 썼는지 원래 이름과 라이선스까지 앱 안 '설정 › 오픈 소스 라이선스'에 모두 밝혀 두었습니다.</p>
@@ -430,14 +447,14 @@ footer .tm p{margin:0 0 6px}
 
       <div class="give">
         <h3>가져다 쓰기만 하지 않습니다</h3>
-        <p>앱을 만들다 찾은 문제와 고친 내용은 원래 프로젝트에 돌려보냅니다. 저희는 이 프로젝트들의 관리자가 아니라, 쓰는 사람으로서 조금씩 힘을 보태고 있습니다.</p>
+        <p>앱을 만들다 찾은 문제와 고친 내용 가운데 일부를 원래 프로젝트에 보냈습니다. 나머지도 정리해서 보낼 계획입니다. 저희는 이 프로젝트들의 관리자가 아니라, 쓰는 사람으로서 조금씩 힘을 보태고 있습니다.</p>
         <ul class="contribs">
           <li><span class="who">rhwp</span><span class="tag ok">반영됨</span><a href="https://github.com/edwardkim/rhwp/pull/10390" rel="noopener">취소선 없는 글자 모양에 켠 취소선을 실선으로 저장하도록 고침</a></li>
           <li><span class="who">rhwp</span><span class="tag re">보고함</span><a href="https://github.com/edwardkim/rhwp/issues/10384" rel="noopener">표 칸 안에 글자처럼 넣은 그림이 칸 밖으로 밀려나는 문제</a></li>
-          <li><span class="who">rhwp</span><span class="tag re">보고함</span><a href="https://github.com/edwardkim/rhwp/issues/10383" rel="noopener">HWP 97 문서의 수식에서 합 기호와 근호 안 글자가 제자리에 놓이지 않는 문제</a></li>
+          <li><span class="who">rhwp</span><span class="tag ok">보고함, 원래 프로젝트에서 고침</span><a href="https://github.com/edwardkim/rhwp/issues/10383" rel="noopener">HWP 97 문서의 수식에서 합 기호와 근호 안 글자가 제자리에 놓이지 않는 문제</a></li>
           <li><span class="who">cadcraft, 순수소프트의 도면 앱 순수CAD에 쓰는 엔진</span><span class="tag ok">반영됨</span><a href="https://github.com/storytold/cadcraft/pulls?q=is%3Apr+author%3Ajwgo" rel="noopener">채우기를 끈 굵은 폴리선, 찾을 수 없는 외부 참조의 경로 표시, WIPEOUT 가리기, 높이 없이 저장된 글자, 더 빠른 파일 읽기 등 여러 수정</a></li>
         </ul>
-        <p class="fine">이 밖에도 검토를 기다리는 수정이 있습니다. 모든 기여는 <a href="https://github.com/jwgo" rel="noopener">GitHub의 jwgo</a>에서 볼 수 있습니다.</p>
+        <p class="fine">모든 기여는 <a href="https://github.com/jwgo" rel="noopener">GitHub의 jwgo</a>에서 볼 수 있습니다.</p>
       </div>
     </div>
   </div>
@@ -446,7 +463,7 @@ footer .tm p{margin:0 0 6px}
 <section class="faq" id="faq" aria-labelledby="faq-title">
   <div class="wrap grid">
     <div>
-      <p class="label"><b>05</b> 자주 묻는 질문</p>
+      <p class="label"><b>06</b> 자주 묻는 질문</p>
       <h2 class="h2" id="faq-title">궁금하신 점</h2>
     </div>
     <div class="qa">
@@ -463,7 +480,7 @@ footer .tm p{margin:0 0 6px}
 <section class="faq" id="guide" aria-labelledby="guide-title">
   <div class="wrap grid">
     <div>
-      <p class="label"><b>06</b> 쓰는 법</p>
+      <p class="label"><b>07</b> 쓰는 법</p>
       <h2 class="h2" id="guide-title">휴대폰으로 문서 다루기</h2>
     </div>
     <div class="qa guides">
